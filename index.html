@@ -1,87 +1,18 @@
-<!DOCTYPE html>
+
+<!DOCTYPE htm1>
+
 <html lang="hi">
+
 <head>
-  <meta charset="UTF-8">
-  <title>Login Page</title>
-  <style>
-    body { 
-      font-family: Arial; 
-      background: #4CAF50; 
-      display: flex; 
-      justify-content: center; 
-      align-items: center; 
-      height: 100vh; 
-    }
-    .login-box {
-      background: white;
-      padding: 30px;
-      border-radius: 10px;
-      box-shadow: 0 0 20px rgba(0,0,0,0.2);
-      width: 300px;
-    }
-    input { 
-      width: 100%; 
-      padding: 10px; 
-      margin: 10px 0; 
-      border: 1px solid #ccc; 
-      border-radius: 5px; 
-    }
-    button { 
-      width: 100%; 
-      padding: 10px; 
-      background: #4CAF50; 
-      color: white; 
-      border: none; 
-      border-radius: 5px; 
-      cursor: pointer; 
-    }
-    button:hover { background: #45a049; }
-    #error { color: red; display: none; }
-  </style>
-</head>
-<body>
-  <div class="login-box">
-    <h2>🔒 Login</h2>
-    <input type="text" id="username" placeholder="Username">
-    <input type="password" id="password" placeholder="Password">
-    <button onclick="checkLogin()">Login</button>
-    <p id="error">Username ya Password galat hai!</p>
-  </div>
 
-  <div id="main-content" style="display:none; text-align:center; color:white;">
-    <h1>Welcome!</h1>
-    <p>Ye password wali protected page hai 🎉</p>
-    <button onclick="logout()">Logout</button>
-  </div>
+<meta charset="UTF-8">
 
-  <script>
-    // Yaha apna username aur password set karo
-    const correctUser = "admin";
-    const correctPass = "1234";
+<meta name="viewport" content="width=devi
 
-    function checkLogin() {
-      let user = document.getElementById("username").value;
-      let pass = document.getElementById("password").value;
+<title>Meri Website</title>
 
-      if(user === correctUser && pass === correctPass) {
-        document.querySelector(".login-box").style.display = "none";
-        document.getElementById("main-content").style.display = "block";
-        localStorage.setItem("loggedIn", "true"); // Login yaad rahega
-      } else {
-        document.getElementById("error").style.display = "block";
-      }
-    }
+<style>
 
-    function logout() {
-      localStorage.removeItem("loggedIn");
-      location.reload();
-    }
+body {
 
-    // Agar pehle se login hai to direct andar jao
-    if(localStorage.getItem("loggedIn") === "true") {
-      document.querySelector(".login-box").style.display = "none";
-      document.getElementById("main-content").style.display = "block";
-    }
-  </script>
-</body>
-</html>
+font-family: Arial, sans-serif;
